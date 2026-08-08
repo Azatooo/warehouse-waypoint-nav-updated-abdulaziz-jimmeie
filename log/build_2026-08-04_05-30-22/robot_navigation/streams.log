@@ -1,0 +1,30 @@
+[0.172s] Invoking command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation -- -j4 -l4
+[0.405s] Invoked command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation -- -j4 -l4
+[0.427s] Invoking command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation
+[0.450s] -- Install configuration: ""
+[0.451s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/launch
+[0.464s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/launch/slam_toolbox_online_async.launch.py
+[0.478s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/launch/amcl.launch.py
+[0.492s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config
+[0.507s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/amcl.yaml
+[0.526s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/slam_toolbox_online_async.yaml
+[0.538s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/maps
+[0.541s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/maps/warehouse_map.pgm
+[0.541s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/maps/warehouse_map.yaml
+[0.541s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/rviz
+[0.541s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/ament_index/resource_index/package_run_dependencies/robot_navigation
+[0.542s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/ament_index/resource_index/parent_prefix_path/robot_navigation
+[0.542s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/environment/ament_prefix_path.sh
+[0.542s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/environment/ament_prefix_path.dsv
+[0.542s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/environment/path.sh
+[0.542s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/environment/path.dsv
+[0.542s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/local_setup.bash
+[0.542s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/local_setup.sh
+[0.542s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/local_setup.zsh
+[0.553s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/local_setup.dsv
+[0.553s] -- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/package.dsv
+[0.590s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/ament_index/resource_index/packages/robot_navigation
+[0.602s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/cmake/robot_navigationConfig.cmake
+[0.617s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/cmake/robot_navigationConfig-version.cmake
+[0.633s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/package.xml
+[0.633s] Invoked command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation

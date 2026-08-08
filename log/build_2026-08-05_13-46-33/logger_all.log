@@ -1,0 +1,193 @@
+[0.270s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.270s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7f3087e41760>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f3087e41280>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f3087e41280>>)
+[0.375s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.376s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.381s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.386s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.391s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.400s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.405s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.419s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.423s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.424s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.472s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.477s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.481s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.492s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.492s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.493s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extensions ['ignore', 'ignore_ament_install']
+[0.498s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extension 'ignore'
+[0.504s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extension 'ignore_ament_install'
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extensions ['colcon_pkg']
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extension 'colcon_pkg'
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extensions ['colcon_meta']
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extension 'colcon_meta'
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extensions ['ros']
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extension 'ros'
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extensions ['cmake', 'python']
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extension 'cmake'
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extension 'python'
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extensions ['python_setup_py']
+[0.505s] Level 1:colcon.colcon_core.package_identification:_identify(images) by extension 'python_setup_py'
+[0.506s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(robot_navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.522s] Level 1:colcon.colcon_core.package_identification:_identify(robot_navigation) by extension 'ignore'
+[0.522s] Level 1:colcon.colcon_core.package_identification:_identify(robot_navigation) by extension 'ignore_ament_install'
+[0.522s] Level 1:colcon.colcon_core.package_identification:_identify(robot_navigation) by extensions ['colcon_pkg']
+[0.522s] Level 1:colcon.colcon_core.package_identification:_identify(robot_navigation) by extension 'colcon_pkg'
+[0.522s] Level 1:colcon.colcon_core.package_identification:_identify(robot_navigation) by extensions ['colcon_meta']
+[0.523s] Level 1:colcon.colcon_core.package_identification:_identify(robot_navigation) by extension 'colcon_meta'
+[0.523s] Level 1:colcon.colcon_core.package_identification:_identify(robot_navigation) by extensions ['ros']
+[0.523s] Level 1:colcon.colcon_core.package_identification:_identify(robot_navigation) by extension 'ros'
+[0.533s] DEBUG:colcon.colcon_core.package_identification:Package 'robot_navigation' with type 'ros.ament_cmake' and name 'robot_navigation'
+[0.534s] Level 1:colcon.colcon_core.package_identification:_identify(warehouse_waypoints) by extensions ['ignore', 'ignore_ament_install']
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(warehouse_waypoints) by extension 'ignore'
+[0.542s] Level 1:colcon.colcon_core.package_identification:_identify(warehouse_waypoints) by extension 'ignore_ament_install'
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(warehouse_waypoints) by extensions ['colcon_pkg']
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(warehouse_waypoints) by extension 'colcon_pkg'
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(warehouse_waypoints) by extensions ['colcon_meta']
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(warehouse_waypoints) by extension 'colcon_meta'
+[0.547s] Level 1:colcon.colcon_core.package_identification:_identify(warehouse_waypoints) by extensions ['ros']
+[0.548s] Level 1:colcon.colcon_core.package_identification:_identify(warehouse_waypoints) by extension 'ros'
+[0.553s] DEBUG:colcon.colcon_core.package_identification:Package 'warehouse_waypoints' with type 'ros.ament_python' and name 'warehouse_waypoints'
+[0.555s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.559s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.563s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.563s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.563s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.607s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.607s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.665s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install
+[0.670s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /root/workspaces/turtlebot_ws/install
+[0.676s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 455 installed packages in /opt/ros/jazzy
+[0.679s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.886s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'cmake_args' from command line to 'None'
+[0.886s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'cmake_target' from command line to 'None'
+[0.891s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.900s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.908s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'cmake_clean_first' from command line to 'False'
+[0.913s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'cmake_force_configure' from command line to 'False'
+[0.918s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'ament_cmake_args' from command line to 'None'
+[0.924s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.927s] Level 5:colcon.colcon_core.verb:set package 'robot_navigation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.932s] DEBUG:colcon.colcon_core.verb:Building package 'robot_navigation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation', 'merge_install': False, 'path': '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/robot_navigation', 'symlink_install': False, 'test_result_base': None}
+[0.933s] Level 5:colcon.colcon_core.verb:set package 'warehouse_waypoints' build argument 'cmake_args' from command line to 'None'
+[0.938s] Level 5:colcon.colcon_core.verb:set package 'warehouse_waypoints' build argument 'cmake_target' from command line to 'None'
+[0.943s] Level 5:colcon.colcon_core.verb:set package 'warehouse_waypoints' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.943s] Level 5:colcon.colcon_core.verb:set package 'warehouse_waypoints' build argument 'cmake_clean_cache' from command line to 'False'
+[0.943s] Level 5:colcon.colcon_core.verb:set package 'warehouse_waypoints' build argument 'cmake_clean_first' from command line to 'False'
+[0.943s] Level 5:colcon.colcon_core.verb:set package 'warehouse_waypoints' build argument 'cmake_force_configure' from command line to 'False'
+[0.943s] Level 5:colcon.colcon_core.verb:set package 'warehouse_waypoints' build argument 'ament_cmake_args' from command line to 'None'
+[0.943s] Level 5:colcon.colcon_core.verb:set package 'warehouse_waypoints' build argument 'catkin_cmake_args' from command line to 'None'
+[0.943s] Level 5:colcon.colcon_core.verb:set package 'warehouse_waypoints' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.943s] DEBUG:colcon.colcon_core.verb:Building package 'warehouse_waypoints' with the following arguments: {'ament_cmake_args': None, 'build_base': '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints', 'merge_install': False, 'path': '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/warehouse_waypoints', 'symlink_install': False, 'test_result_base': None}
+[0.943s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.946s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.951s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/robot_navigation' with build type 'ament_cmake'
+[0.956s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/robot_navigation'
+[0.959s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.960s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.960s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.024s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/warehouse_waypoints' with build type 'ament_python'
+[1.025s] Level 1:colcon.colcon_core.shell:create_environment_hook('warehouse_waypoints', 'ament_prefix_path')
+[1.029s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/warehouse_waypoints/hook/ament_prefix_path.ps1'
+[1.051s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/warehouse_waypoints/hook/ament_prefix_path.dsv'
+[1.067s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/warehouse_waypoints/hook/ament_prefix_path.sh'
+[1.084s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.084s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.261s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints:/opt/ros/jazzy /usr/bin/cmake --build /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation -- -j4 -l4
+[1.778s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/warehouse_waypoints'
+[1.778s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.783s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.841s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints:/opt/ros/jazzy /usr/bin/cmake --build /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation -- -j4 -l4
+[1.893s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints:/opt/ros/jazzy /usr/bin/cmake --install /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation
+[2.531s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_navigation)
+[2.535s] Level 1:colcon.colcon_core.environment:checking '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation' for CMake module files
+[2.537s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints:/opt/ros/jazzy /usr/bin/cmake --install /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation
+[2.543s] Level 1:colcon.colcon_core.environment:checking '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation' for CMake config files
+[2.558s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_navigation', 'cmake_prefix_path')
+[2.562s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/hook/cmake_prefix_path.ps1'
+[2.582s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/hook/cmake_prefix_path.dsv'
+[2.604s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/hook/cmake_prefix_path.sh'
+[2.623s] Level 1:colcon.colcon_core.environment:checking '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/bin'
+[2.624s] Level 1:colcon.colcon_core.environment:checking '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/lib/pkgconfig/robot_navigation.pc'
+[2.624s] Level 1:colcon.colcon_core.environment:checking '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/lib/python3.12/site-packages'
+[2.625s] Level 1:colcon.colcon_core.environment:checking '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/bin'
+[2.630s] INFO:colcon.colcon_core.shell:Creating package script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/package.ps1'
+[2.652s] INFO:colcon.colcon_core.shell:Creating package descriptor '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/package.dsv'
+[2.667s] INFO:colcon.colcon_core.shell:Creating package script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/package.sh'
+[2.687s] INFO:colcon.colcon_core.shell:Creating package script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/package.bash'
+[2.704s] INFO:colcon.colcon_core.shell:Creating package script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/package.zsh'
+[2.723s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/colcon-core/packages/robot_navigation)
+[2.746s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_navigation)
+[2.746s] Level 1:colcon.colcon_core.environment:checking '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation' for CMake module files
+[2.750s] Level 1:colcon.colcon_core.environment:checking '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation' for CMake config files
+[2.761s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_navigation', 'cmake_prefix_path')
+[2.761s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/hook/cmake_prefix_path.ps1'
+[2.778s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/hook/cmake_prefix_path.dsv'
+[2.798s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/hook/cmake_prefix_path.sh'
+[2.816s] Level 1:colcon.colcon_core.environment:checking '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/bin'
+[2.816s] Level 1:colcon.colcon_core.environment:checking '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/lib/pkgconfig/robot_navigation.pc'
+[2.817s] Level 1:colcon.colcon_core.environment:checking '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/lib/python3.12/site-packages'
+[2.823s] Level 1:colcon.colcon_core.environment:checking '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/bin'
+[2.828s] INFO:colcon.colcon_core.shell:Creating package script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/package.ps1'
+[2.846s] INFO:colcon.colcon_core.shell:Creating package descriptor '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/package.dsv'
+[2.863s] INFO:colcon.colcon_core.shell:Creating package script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/package.sh'
+[2.879s] INFO:colcon.colcon_core.shell:Creating package script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/package.bash'
+[2.895s] INFO:colcon.colcon_core.shell:Creating package script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/package.zsh'
+[2.912s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/colcon-core/packages/robot_navigation)
+[3.428s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: alias, build_scripts, bdist_rpm, install_headers, setopt, test, compile_catalog, bdist_egg, register, clean, egg_info, bdist, build_clib, upload, install_scripts, build_ext, editable_wheel, update_catalog, build, upload_docs, check, init_catalog, easy_install, symlink_data, bdist_wheel, install_lib, install, develop, install_egg_info, rotate, install_data, extract_messages, saveopts, dist_info, sdist, build_py, bdist_dumb
+[3.482s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/warehouse_waypoints': PYTHONPATH=/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/warehouse_waypoints build --build-base /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/build install --record /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/install.log --install-scripts $base/lib/warehouse_waypoints --single-version-externally-managed install_data
+[5.156s] Level 1:colcon.colcon_core.environment:checking '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints' for CMake module files
+[5.157s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/warehouse_waypoints' returned '0': PYTHONPATH=/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/warehouse_waypoints build --build-base /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/build install --record /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/install.log --install-scripts $base/lib/warehouse_waypoints --single-version-externally-managed install_data
+[5.169s] Level 1:colcon.colcon_core.environment:checking '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints' for CMake config files
+[5.183s] Level 1:colcon.colcon_core.environment:checking '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib'
+[5.184s] Level 1:colcon.colcon_core.environment:checking '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/bin'
+[5.188s] Level 1:colcon.colcon_core.environment:checking '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/pkgconfig/warehouse_waypoints.pc'
+[5.193s] Level 1:colcon.colcon_core.environment:checking '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages'
+[5.202s] Level 1:colcon.colcon_core.shell:create_environment_hook('warehouse_waypoints', 'pythonpath')
+[5.207s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/warehouse_waypoints/hook/pythonpath.ps1'
+[5.230s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/warehouse_waypoints/hook/pythonpath.dsv'
+[5.247s] INFO:colcon.colcon_core.shell:Creating environment hook '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/warehouse_waypoints/hook/pythonpath.sh'
+[5.265s] Level 1:colcon.colcon_core.environment:checking '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/bin'
+[5.265s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(warehouse_waypoints)
+[5.270s] INFO:colcon.colcon_core.shell:Creating package script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/warehouse_waypoints/package.ps1'
+[5.287s] INFO:colcon.colcon_core.shell:Creating package descriptor '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/warehouse_waypoints/package.dsv'
+[5.304s] INFO:colcon.colcon_core.shell:Creating package script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/warehouse_waypoints/package.sh'
+[5.318s] INFO:colcon.colcon_core.shell:Creating package script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/warehouse_waypoints/package.bash'
+[5.334s] INFO:colcon.colcon_core.shell:Creating package script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/warehouse_waypoints/package.zsh'
+[5.349s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/colcon-core/packages/warehouse_waypoints)
+[5.373s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[5.373s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[5.373s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[5.373s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[5.409s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[5.410s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[5.416s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[5.420s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[5.432s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message
+[5.433s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[5.438s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/local_setup.ps1'
+[5.459s] INFO:colcon.colcon_core.shell:Creating prefix util module '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/_local_setup_util_ps1.py'
+[5.484s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/setup.ps1'
+[5.518s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/local_setup.sh'
+[5.537s] INFO:colcon.colcon_core.shell:Creating prefix util module '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/_local_setup_util_sh.py'
+[5.562s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/setup.sh'
+[5.594s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/local_setup.bash'
+[5.609s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/setup.bash'
+[5.640s] INFO:colcon.colcon_core.shell:Creating prefix script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/local_setup.zsh'
+[5.658s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/setup.zsh'

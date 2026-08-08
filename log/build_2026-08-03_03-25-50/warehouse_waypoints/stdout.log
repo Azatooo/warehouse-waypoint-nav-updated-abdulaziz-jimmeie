@@ -1,0 +1,30 @@
+running egg_info
+creating ../build/warehouse_waypoints/warehouse_waypoints.egg-info
+writing ../build/warehouse_waypoints/warehouse_waypoints.egg-info/PKG-INFO
+writing dependency_links to ../build/warehouse_waypoints/warehouse_waypoints.egg-info/dependency_links.txt
+writing requirements to ../build/warehouse_waypoints/warehouse_waypoints.egg-info/requires.txt
+writing top-level names to ../build/warehouse_waypoints/warehouse_waypoints.egg-info/top_level.txt
+writing manifest file '../build/warehouse_waypoints/warehouse_waypoints.egg-info/SOURCES.txt'
+reading manifest file '../build/warehouse_waypoints/warehouse_waypoints.egg-info/SOURCES.txt'
+writing manifest file '../build/warehouse_waypoints/warehouse_waypoints.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/build
+creating /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/build/lib
+creating /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/build/lib/warehouse_waypoints
+copying warehouse_waypoints/__init__.py -> /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/build/lib/warehouse_waypoints
+running install
+running install_lib
+creating /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages/warehouse_waypoints
+copying /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/build/lib/warehouse_waypoints/__init__.py -> /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages/warehouse_waypoints
+byte-compiling /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages/warehouse_waypoints/__init__.py to __init__.cpython-312.pyc
+running install_data
+creating /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/ament_index
+creating /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/ament_index/resource_index
+creating /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/ament_index/resource_index/packages
+copying resource/warehouse_waypoints -> /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/ament_index/resource_index/packages
+copying package.xml -> /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/warehouse_waypoints
+running install_egg_info
+Copying ../build/warehouse_waypoints/warehouse_waypoints.egg-info to /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages/warehouse_waypoints-0.0.0-py3.12.egg-info
+running install_scripts
+writing list of installed files to '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/install.log'

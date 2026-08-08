@@ -1,0 +1,34 @@
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found nav2_msgs: 1.3.12 (/opt/ros/jazzy/share/nav2_msgs/cmake)
+-- Found tf2: 0.36.21 (/opt/ros/jazzy/share/tf2/cmake)
+-- Found tf2_ros: 0.36.21 (/opt/ros/jazzy/share/tf2_ros/cmake)
+-- Found visualization_msgs: 5.3.8 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Configured 'flake8' exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (2.1s)
+-- Generating done (0.5s)
+-- Build files have been written to: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation
+-- Install configuration: ""
+-- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/launch
+-- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/launch/slam_toolbox_online_async.launch.py
+-- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/launch/amcl.launch.py
+-- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/launch/nav2_bringup.launch.py
+-- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config
+-- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/amcl.yaml
+-- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/bt_navigator.yaml
+-- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/slam_toolbox_online_async.yaml
+-- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/controller_server.yaml
+-- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/behavior_server.yaml
+-- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/planner_server.yaml

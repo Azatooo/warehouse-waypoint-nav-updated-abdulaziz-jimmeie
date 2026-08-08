@@ -1,0 +1,44 @@
+[0.227s] Invoking command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation -- -j4 -l4
+[0.376s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.805s] -- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.907s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.943s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.996s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.069s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.251s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.251s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.383s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.521s] -- Found nav2_msgs: 1.3.12 (/opt/ros/jazzy/share/nav2_msgs/cmake)
+[1.756s] -- Found tf2: 0.36.21 (/opt/ros/jazzy/share/tf2/cmake)
+[1.783s] -- Found tf2_ros: 0.36.21 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[1.897s] -- Found visualization_msgs: 5.3.8 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[1.957s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.293s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.293s] -- Configured 'flake8' exclude dirs and/or files: 
+[2.307s] -- Added test 'lint_cmake' to check CMake code style
+[2.323s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.361s] -- Added test 'xmllint' to check XML markup files
+[2.433s] -- Configuring done (2.1s)
+[2.972s] -- Generating done (0.5s)
+[3.908s] -- Build files have been written to: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation
+[3.968s] Invoked command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation -- -j4 -l4
+[3.995s] Invoking command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation
+[4.008s] -- Install configuration: ""
+[4.009s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/launch
+[4.029s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/launch/slam_toolbox_online_async.launch.py
+[4.046s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/launch/amcl.launch.py
+[4.064s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/launch/nav2_bringup.launch.py
+[4.069s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config
+[4.069s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/amcl.yaml
+[4.069s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/bt_navigator.yaml
+[4.073s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/slam_toolbox_online_async.yaml
+[4.082s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/controller_server.yaml
+[4.086s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/behavior_server.yaml
+[4.086s] -- Up-to-date: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/planner_server.yaml
+[4.091s] [31mCMake Error at cmake_install.cmake:46 (file):
+[4.091s]   file INSTALL cannot find
+[4.091s]   "/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/robot_navigation/map":
+[4.092s]   No such file or directory.
+[4.092s] 
+[4.092s] [0m
+[4.092s] Invoked command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation

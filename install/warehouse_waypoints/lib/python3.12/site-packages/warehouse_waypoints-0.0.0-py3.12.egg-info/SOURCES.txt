@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+../build/warehouse_waypoints/warehouse_waypoints.egg-info/PKG-INFO
+../build/warehouse_waypoints/warehouse_waypoints.egg-info/SOURCES.txt
+../build/warehouse_waypoints/warehouse_waypoints.egg-info/dependency_links.txt
+../build/warehouse_waypoints/warehouse_waypoints.egg-info/requires.txt
+../build/warehouse_waypoints/warehouse_waypoints.egg-info/top_level.txt
+../build/warehouse_waypoints/warehouse_waypoints.egg-info/zip-safe
+resource/warehouse_waypoints
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py
+warehouse_waypoints/__init__.py

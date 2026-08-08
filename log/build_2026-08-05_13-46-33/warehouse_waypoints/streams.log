@@ -1,0 +1,19 @@
+[2.458s] Invoking command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/warehouse_waypoints': PYTHONPATH=/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/warehouse_waypoints build --build-base /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/build install --record /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/install.log --install-scripts $base/lib/warehouse_waypoints --single-version-externally-managed install_data
+[3.058s] running egg_info
+[3.124s] writing ../build/warehouse_waypoints/warehouse_waypoints.egg-info/PKG-INFO
+[3.147s] writing dependency_links to ../build/warehouse_waypoints/warehouse_waypoints.egg-info/dependency_links.txt
+[3.169s] writing requirements to ../build/warehouse_waypoints/warehouse_waypoints.egg-info/requires.txt
+[3.185s] writing top-level names to ../build/warehouse_waypoints/warehouse_waypoints.egg-info/top_level.txt
+[3.289s] reading manifest file '../build/warehouse_waypoints/warehouse_waypoints.egg-info/SOURCES.txt'
+[3.305s] writing manifest file '../build/warehouse_waypoints/warehouse_waypoints.egg-info/SOURCES.txt'
+[3.324s] running build
+[3.345s] running build_py
+[3.365s] running install
+[3.384s] running install_lib
+[3.404s] running install_data
+[3.411s] running install_egg_info
+[3.470s] removing '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages/warehouse_waypoints-0.0.0-py3.12.egg-info' (and everything under it)
+[3.516s] Copying ../build/warehouse_waypoints/warehouse_waypoints.egg-info to /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages/warehouse_waypoints-0.0.0-py3.12.egg-info
+[3.699s] running install_scripts
+[4.065s] writing list of installed files to '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/install.log'
+[4.132s] Invoked command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/warehouse_waypoints' returned '0': PYTHONPATH=/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/warehouse_waypoints build --build-base /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/build install --record /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/install.log --install-scripts $base/lib/warehouse_waypoints --single-version-externally-managed install_data

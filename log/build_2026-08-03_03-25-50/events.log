@@ -1,0 +1,255 @@
+[0.000000] (-) TimerEvent: {}
+[0.000310] (robot_navigation) JobQueued: {'identifier': 'robot_navigation', 'dependencies': OrderedDict()}
+[0.000374] (warehouse_waypoints) JobQueued: {'identifier': 'warehouse_waypoints', 'dependencies': OrderedDict()}
+[0.000407] (robot_navigation) JobStarted: {'identifier': 'robot_navigation'}
+[0.067182] (warehouse_waypoints) JobStarted: {'identifier': 'warehouse_waypoints'}
+[0.095081] (-) TimerEvent: {}
+[0.195560] (-) TimerEvent: {}
+[0.202644] (robot_navigation) JobProgress: {'identifier': 'robot_navigation', 'progress': 'cmake'}
+[0.266983] (robot_navigation) Command: {'cmd': ['/usr/bin/cmake', '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/robot_navigation', '-DCMAKE_INSTALL_PREFIX=/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation'], 'cwd': '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'ACTIVE_WS_PATH': '/root/workspaces/turtlebot_ws', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'SUPERVISOR_GROUP_NAME': 'ttyd', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'HOSTNAME': 'ip-172-31-44-127.eu-central-1.compute.internal', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/root', 'EFS_PATH': '/workspaces/ec549c7e-9bff-47e9-9b6f-ed2414f943e1', 'OLDPWD': '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/robot_navigation', 'ROS_PYTHON_VERSION': '3', 'AWS_CONTAINER_CREDENTIALS_RELATIVE_URI': '/v2/credentials/da9220f9-f96a-4f77-bb6d-8a727c6b043d', 'AWS_EXECUTION_ENV': 'AWS_ECS_FARGATE', 'COLCON_PREFIX_PATH': '/root/workspaces/turtlebot_ws/install', 'ECS_AGENT_URI': 'http://169.254.170.2/api/44633280471b4916856d6c9cf03e6a98-1842134484', 'ROS_DISTRO': 'jazzy', 'AWS_DEFAULT_REGION': 'eu-central-1', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'ECS_CONTAINER_METADATA_URI_V4': 'http://169.254.170.2/v4/44633280471b4916856d6c9cf03e6a98-1842134484', 'TERM': 'xterm-256color', 'ECS_CONTAINER_METADATA_URI': 'http://169.254.170.2/v3/44633280471b4916856d6c9cf03e6a98-1842134484', 'SESSION_UUID': 'ec549c7e-9bff-47e9-9b6f-ed2414f943e1', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'XDG_RUNTIME_DIR': '/tmp/runtime-root', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SUPERVISOR_ENABLED': '1', 'ROS_DOMAIN_ID': '30', 'AMENT_PREFIX_PATH': '/root/workspaces/turtlebot_ws/install/warehouse_world:/root/workspaces/turtlebot_ws/install/turtlebot3_simulations:/root/workspaces/turtlebot_ws/install/turtlebot3_gazebo:/root/workspaces/turtlebot_ws/install/turtlebot3_fake_node:/opt/ros/jazzy', 'DEBIAN_FRONTEND': 'noninteractive', 'ACTIVE_WS_NAME': 'turtlebot_ws', 'AWS_REGION': 'eu-central-1', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'SUPERVISOR_SERVER_URL': 'unix:///var/run/supervisor.sock', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'SUPERVISOR_PROCESS_NAME': 'ttyd', 'PWD': '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation', 'TURTLEBOT3_MODEL': 'burger', 'LC_ALL': 'en_US.UTF-8', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/root/workspaces/turtlebot_ws/install/warehouse_world:/root/workspaces/turtlebot_ws/install/turtlebot3_simulations:/root/workspaces/turtlebot_ws/install/turtlebot3_gazebo:/root/workspaces/turtlebot_ws/install/turtlebot3_fake_node:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.314602] (-) TimerEvent: {}
+[0.415198] (-) TimerEvent: {}
+[0.515654] (-) TimerEvent: {}
+[0.615986] (-) TimerEvent: {}
+[0.716339] (-) TimerEvent: {}
+[0.816877] (-) TimerEvent: {}
+[0.905069] (robot_navigation) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.916971] (-) TimerEvent: {}
+[1.017274] (-) TimerEvent: {}
+[1.117602] (-) TimerEvent: {}
+[1.218303] (-) TimerEvent: {}
+[1.319174] (-) TimerEvent: {}
+[1.419724] (-) TimerEvent: {}
+[1.451117] (robot_navigation) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[1.519831] (-) TimerEvent: {}
+[1.580044] (robot_navigation) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.619960] (-) TimerEvent: {}
+[1.720559] (-) TimerEvent: {}
+[1.821206] (-) TimerEvent: {}
+[1.921819] (-) TimerEvent: {}
+[2.022161] (-) TimerEvent: {}
+[2.122569] (-) TimerEvent: {}
+[2.222911] (-) TimerEvent: {}
+[2.323657] (-) TimerEvent: {}
+[2.424003] (-) TimerEvent: {}
+[2.524379] (-) TimerEvent: {}
+[2.617930] (robot_navigation) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.624483] (-) TimerEvent: {}
+[2.676091] (robot_navigation) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.677153] (robot_navigation) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.678390] (robot_navigation) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.724572] (-) TimerEvent: {}
+[2.757854] (robot_navigation) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.825683] (-) TimerEvent: {}
+[2.926165] (-) TimerEvent: {}
+[3.026645] (-) TimerEvent: {}
+[3.066486] (warehouse_waypoints) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/warehouse_waypoints', 'build', '--build-base', '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/build', 'install', '--record', '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/install.log', '--install-scripts', '$base/lib/warehouse_waypoints', '--single-version-externally-managed', 'install_data'], 'cwd': '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/warehouse_waypoints', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'ACTIVE_WS_PATH': '/root/workspaces/turtlebot_ws', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'SUPERVISOR_GROUP_NAME': 'ttyd', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'HOSTNAME': 'ip-172-31-44-127.eu-central-1.compute.internal', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/root', 'EFS_PATH': '/workspaces/ec549c7e-9bff-47e9-9b6f-ed2414f943e1', 'OLDPWD': '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/robot_navigation', 'ROS_PYTHON_VERSION': '3', 'AWS_CONTAINER_CREDENTIALS_RELATIVE_URI': '/v2/credentials/da9220f9-f96a-4f77-bb6d-8a727c6b043d', 'AWS_EXECUTION_ENV': 'AWS_ECS_FARGATE', 'COLCON_PREFIX_PATH': '/root/workspaces/turtlebot_ws/install', 'ECS_AGENT_URI': 'http://169.254.170.2/api/44633280471b4916856d6c9cf03e6a98-1842134484', 'ROS_DISTRO': 'jazzy', 'AWS_DEFAULT_REGION': 'eu-central-1', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'ECS_CONTAINER_METADATA_URI_V4': 'http://169.254.170.2/v4/44633280471b4916856d6c9cf03e6a98-1842134484', 'TERM': 'xterm-256color', 'ECS_CONTAINER_METADATA_URI': 'http://169.254.170.2/v3/44633280471b4916856d6c9cf03e6a98-1842134484', 'SESSION_UUID': 'ec549c7e-9bff-47e9-9b6f-ed2414f943e1', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'XDG_RUNTIME_DIR': '/tmp/runtime-root', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SUPERVISOR_ENABLED': '1', 'ROS_DOMAIN_ID': '30', 'AMENT_PREFIX_PATH': '/root/workspaces/turtlebot_ws/install/warehouse_world:/root/workspaces/turtlebot_ws/install/turtlebot3_simulations:/root/workspaces/turtlebot_ws/install/turtlebot3_gazebo:/root/workspaces/turtlebot_ws/install/turtlebot3_fake_node:/opt/ros/jazzy', 'DEBIAN_FRONTEND': 'noninteractive', 'ACTIVE_WS_NAME': 'turtlebot_ws', 'AWS_REGION': 'eu-central-1', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'SUPERVISOR_SERVER_URL': 'unix:///var/run/supervisor.sock', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'SUPERVISOR_PROCESS_NAME': 'ttyd', 'PWD': '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints', 'TURTLEBOT3_MODEL': 'burger', 'LC_ALL': 'en_US.UTF-8', 'PYTHONPATH': '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/root/workspaces/turtlebot_ws/install/warehouse_world:/root/workspaces/turtlebot_ws/install/turtlebot3_simulations:/root/workspaces/turtlebot_ws/install/turtlebot3_gazebo:/root/workspaces/turtlebot_ws/install/turtlebot3_fake_node:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[3.126748] (-) TimerEvent: {}
+[3.227338] (-) TimerEvent: {}
+[3.327940] (-) TimerEvent: {}
+[3.428503] (-) TimerEvent: {}
+[3.528833] (-) TimerEvent: {}
+[3.629175] (-) TimerEvent: {}
+[3.729511] (-) TimerEvent: {}
+[3.746970] (warehouse_waypoints) StdoutLine: {'line': b'running egg_info\n'}
+[3.747724] (warehouse_waypoints) StdoutLine: {'line': b'creating ../build/warehouse_waypoints/warehouse_waypoints.egg-info\n'}
+[3.797698] (warehouse_waypoints) StdoutLine: {'line': b'writing ../build/warehouse_waypoints/warehouse_waypoints.egg-info/PKG-INFO\n'}
+[3.825839] (warehouse_waypoints) StdoutLine: {'line': b'writing dependency_links to ../build/warehouse_waypoints/warehouse_waypoints.egg-info/dependency_links.txt\n'}
+[3.829605] (-) TimerEvent: {}
+[3.839543] (warehouse_waypoints) StdoutLine: {'line': b'writing requirements to ../build/warehouse_waypoints/warehouse_waypoints.egg-info/requires.txt\n'}
+[3.845548] (robot_navigation) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.849937] (warehouse_waypoints) StdoutLine: {'line': b'writing top-level names to ../build/warehouse_waypoints/warehouse_waypoints.egg-info/top_level.txt\n'}
+[3.863682] (warehouse_waypoints) StdoutLine: {'line': b"writing manifest file '../build/warehouse_waypoints/warehouse_waypoints.egg-info/SOURCES.txt'\n"}
+[3.877255] (robot_navigation) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.878514] (robot_navigation) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.883123] (robot_navigation) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.929716] (-) TimerEvent: {}
+[3.966149] (warehouse_waypoints) StdoutLine: {'line': b"reading manifest file '../build/warehouse_waypoints/warehouse_waypoints.egg-info/SOURCES.txt'\n"}
+[3.973804] (warehouse_waypoints) StdoutLine: {'line': b"writing manifest file '../build/warehouse_waypoints/warehouse_waypoints.egg-info/SOURCES.txt'\n"}
+[3.984855] (warehouse_waypoints) StdoutLine: {'line': b'running build\n'}
+[4.001654] (warehouse_waypoints) StdoutLine: {'line': b'running build_py\n'}
+[4.001862] (warehouse_waypoints) StdoutLine: {'line': b'creating /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/build\n'}
+[4.002034] (warehouse_waypoints) StdoutLine: {'line': b'creating /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/build/lib\n'}
+[4.002175] (warehouse_waypoints) StdoutLine: {'line': b'creating /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/build/lib/warehouse_waypoints\n'}
+[4.002309] (warehouse_waypoints) StdoutLine: {'line': b'copying warehouse_waypoints/__init__.py -> /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/build/lib/warehouse_waypoints\n'}
+[4.012066] (warehouse_waypoints) StdoutLine: {'line': b'running install\n'}
+[4.024799] (robot_navigation) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[4.028328] (warehouse_waypoints) StdoutLine: {'line': b'running install_lib\n'}
+[4.035812] (-) TimerEvent: {}
+[4.084903] (warehouse_waypoints) StdoutLine: {'line': b'creating /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages/warehouse_waypoints\n'}
+[4.091451] (warehouse_waypoints) StdoutLine: {'line': b'copying /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/build/lib/warehouse_waypoints/__init__.py -> /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages/warehouse_waypoints\n'}
+[4.114817] (warehouse_waypoints) StdoutLine: {'line': b'byte-compiling /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages/warehouse_waypoints/__init__.py to __init__.cpython-312.pyc\n'}
+[4.135728] (warehouse_waypoints) StdoutLine: {'line': b'running install_data\n'}
+[4.149914] (-) TimerEvent: {}
+[4.154467] (warehouse_waypoints) StdoutLine: {'line': b'creating /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/ament_index\n'}
+[4.157532] (warehouse_waypoints) StdoutLine: {'line': b'creating /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/ament_index/resource_index\n'}
+[4.157643] (warehouse_waypoints) StdoutLine: {'line': b'creating /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/ament_index/resource_index/packages\n'}
+[4.157795] (warehouse_waypoints) StdoutLine: {'line': b'copying resource/warehouse_waypoints -> /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/ament_index/resource_index/packages\n'}
+[4.169141] (warehouse_waypoints) StdoutLine: {'line': b'copying package.xml -> /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/warehouse_waypoints\n'}
+[4.188673] (warehouse_waypoints) StdoutLine: {'line': b'running install_egg_info\n'}
+[4.232233] (warehouse_waypoints) StdoutLine: {'line': b'Copying ../build/warehouse_waypoints/warehouse_waypoints.egg-info to /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages/warehouse_waypoints-0.0.0-py3.12.egg-info\n'}
+[4.250011] (-) TimerEvent: {}
+[4.350323] (-) TimerEvent: {}
+[4.371574] (warehouse_waypoints) StdoutLine: {'line': b'running install_scripts\n'}
+[4.450453] (-) TimerEvent: {}
+[4.550803] (-) TimerEvent: {}
+[4.651123] (-) TimerEvent: {}
+[4.666735] (robot_navigation) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[4.745593] (warehouse_waypoints) StdoutLine: {'line': b"writing list of installed files to '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/install.log'\n"}
+[4.751215] (-) TimerEvent: {}
+[4.851499] (-) TimerEvent: {}
+[4.876713] (warehouse_waypoints) CommandEnded: {'returncode': 0}
+[4.951600] (-) TimerEvent: {}
+[5.052000] (-) TimerEvent: {}
+[5.075647] (warehouse_waypoints) JobEnded: {'identifier': 'warehouse_waypoints', 'rc': 0}
+[5.152133] (-) TimerEvent: {}
+[5.252430] (-) TimerEvent: {}
+[5.353070] (-) TimerEvent: {}
+[5.453889] (-) TimerEvent: {}
+[5.554278] (-) TimerEvent: {}
+[5.654980] (-) TimerEvent: {}
+[5.752198] (robot_navigation) StdoutLine: {'line': b'-- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[5.755085] (-) TimerEvent: {}
+[5.856864] (-) TimerEvent: {}
+[5.957568] (-) TimerEvent: {}
+[6.058221] (-) TimerEvent: {}
+[6.158770] (-) TimerEvent: {}
+[6.259143] (-) TimerEvent: {}
+[6.344741] (robot_navigation) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[6.359245] (-) TimerEvent: {}
+[6.459577] (-) TimerEvent: {}
+[6.540590] (robot_navigation) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[6.559679] (-) TimerEvent: {}
+[6.660221] (-) TimerEvent: {}
+[6.759473] (robot_navigation) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[6.760391] (-) TimerEvent: {}
+[6.864721] (-) TimerEvent: {}
+[6.965351] (-) TimerEvent: {}
+[6.969602] (robot_navigation) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[7.065500] (-) TimerEvent: {}
+[7.166960] (-) TimerEvent: {}
+[7.267566] (-) TimerEvent: {}
+[7.368091] (-) TimerEvent: {}
+[7.468843] (-) TimerEvent: {}
+[7.569430] (-) TimerEvent: {}
+[7.670074] (-) TimerEvent: {}
+[7.723375] (robot_navigation) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[7.770190] (-) TimerEvent: {}
+[7.790410] (robot_navigation) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[7.870301] (-) TimerEvent: {}
+[7.970636] (-) TimerEvent: {}
+[8.070977] (-) TimerEvent: {}
+[8.171604] (-) TimerEvent: {}
+[8.272283] (-) TimerEvent: {}
+[8.342082] (robot_navigation) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[8.372409] (-) TimerEvent: {}
+[8.429534] (robot_navigation) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[8.472503] (-) TimerEvent: {}
+[8.482229] (robot_navigation) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[8.572607] (-) TimerEvent: {}
+[8.672941] (-) TimerEvent: {}
+[8.773254] (-) TimerEvent: {}
+[8.873759] (-) TimerEvent: {}
+[8.974104] (-) TimerEvent: {}
+[9.074435] (-) TimerEvent: {}
+[9.156065] (robot_navigation) StdoutLine: {'line': b'-- Found nav2_msgs: 1.3.12 (/opt/ros/jazzy/share/nav2_msgs/cmake)\n'}
+[9.174550] (-) TimerEvent: {}
+[9.274888] (-) TimerEvent: {}
+[9.375219] (-) TimerEvent: {}
+[9.475628] (-) TimerEvent: {}
+[9.576648] (-) TimerEvent: {}
+[9.677229] (-) TimerEvent: {}
+[9.780893] (-) TimerEvent: {}
+[9.881513] (-) TimerEvent: {}
+[9.982048] (-) TimerEvent: {}
+[10.082579] (-) TimerEvent: {}
+[10.179625] (robot_navigation) StdoutLine: {'line': b'-- Found tf2: 0.36.21 (/opt/ros/jazzy/share/tf2/cmake)\n'}
+[10.182684] (-) TimerEvent: {}
+[10.250654] (robot_navigation) StdoutLine: {'line': b'-- Found tf2_ros: 0.36.21 (/opt/ros/jazzy/share/tf2_ros/cmake)\n'}
+[10.282799] (-) TimerEvent: {}
+[10.383269] (-) TimerEvent: {}
+[10.483583] (-) TimerEvent: {}
+[10.584030] (-) TimerEvent: {}
+[10.684797] (-) TimerEvent: {}
+[10.785347] (-) TimerEvent: {}
+[10.886013] (-) TimerEvent: {}
+[10.986449] (-) TimerEvent: {}
+[11.048667] (robot_navigation) StdoutLine: {'line': b'-- Found visualization_msgs: 5.3.8 (/opt/ros/jazzy/share/visualization_msgs/cmake)\n'}
+[11.086571] (-) TimerEvent: {}
+[11.186948] (-) TimerEvent: {}
+[11.287312] (-) TimerEvent: {}
+[11.363331] (robot_navigation) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[11.387436] (-) TimerEvent: {}
+[11.488058] (-) TimerEvent: {}
+[11.588383] (-) TimerEvent: {}
+[11.688769] (-) TimerEvent: {}
+[11.789245] (-) TimerEvent: {}
+[11.889628] (-) TimerEvent: {}
+[11.990109] (-) TimerEvent: {}
+[12.090798] (-) TimerEvent: {}
+[12.191121] (-) TimerEvent: {}
+[12.223471] (robot_navigation) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[12.223985] (robot_navigation) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[12.247998] (robot_navigation) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[12.269646] (robot_navigation) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[12.291200] (-) TimerEvent: {}
+[12.326007] (robot_navigation) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[12.391364] (-) TimerEvent: {}
+[12.491688] (-) TimerEvent: {}
+[12.511106] (robot_navigation) StdoutLine: {'line': b'-- Configuring done (12.2s)\n'}
+[12.591821] (-) TimerEvent: {}
+[12.692578] (-) TimerEvent: {}
+[12.792925] (-) TimerEvent: {}
+[12.893573] (-) TimerEvent: {}
+[12.993906] (-) TimerEvent: {}
+[13.078443] (robot_navigation) StdoutLine: {'line': b'-- Generating done (0.5s)\n'}
+[13.094035] (-) TimerEvent: {}
+[13.194367] (-) TimerEvent: {}
+[13.294680] (-) TimerEvent: {}
+[13.340198] (robot_navigation) StdoutLine: {'line': b'-- Build files have been written to: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation\n'}
+[13.362551] (robot_navigation) CommandEnded: {'returncode': 0}
+[13.364758] (robot_navigation) JobProgress: {'identifier': 'robot_navigation', 'progress': 'build'}
+[13.367290] (robot_navigation) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation', '--', '-j4', '-l4'], 'cwd': '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'ACTIVE_WS_PATH': '/root/workspaces/turtlebot_ws', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'SUPERVISOR_GROUP_NAME': 'ttyd', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'HOSTNAME': 'ip-172-31-44-127.eu-central-1.compute.internal', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/root', 'EFS_PATH': '/workspaces/ec549c7e-9bff-47e9-9b6f-ed2414f943e1', 'OLDPWD': '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/robot_navigation', 'ROS_PYTHON_VERSION': '3', 'AWS_CONTAINER_CREDENTIALS_RELATIVE_URI': '/v2/credentials/da9220f9-f96a-4f77-bb6d-8a727c6b043d', 'AWS_EXECUTION_ENV': 'AWS_ECS_FARGATE', 'COLCON_PREFIX_PATH': '/root/workspaces/turtlebot_ws/install', 'ECS_AGENT_URI': 'http://169.254.170.2/api/44633280471b4916856d6c9cf03e6a98-1842134484', 'ROS_DISTRO': 'jazzy', 'AWS_DEFAULT_REGION': 'eu-central-1', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'ECS_CONTAINER_METADATA_URI_V4': 'http://169.254.170.2/v4/44633280471b4916856d6c9cf03e6a98-1842134484', 'TERM': 'xterm-256color', 'ECS_CONTAINER_METADATA_URI': 'http://169.254.170.2/v3/44633280471b4916856d6c9cf03e6a98-1842134484', 'SESSION_UUID': 'ec549c7e-9bff-47e9-9b6f-ed2414f943e1', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'XDG_RUNTIME_DIR': '/tmp/runtime-root', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SUPERVISOR_ENABLED': '1', 'ROS_DOMAIN_ID': '30', 'AMENT_PREFIX_PATH': '/root/workspaces/turtlebot_ws/install/warehouse_world:/root/workspaces/turtlebot_ws/install/turtlebot3_simulations:/root/workspaces/turtlebot_ws/install/turtlebot3_gazebo:/root/workspaces/turtlebot_ws/install/turtlebot3_fake_node:/opt/ros/jazzy', 'DEBIAN_FRONTEND': 'noninteractive', 'ACTIVE_WS_NAME': 'turtlebot_ws', 'AWS_REGION': 'eu-central-1', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'SUPERVISOR_SERVER_URL': 'unix:///var/run/supervisor.sock', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'SUPERVISOR_PROCESS_NAME': 'ttyd', 'PWD': '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation', 'TURTLEBOT3_MODEL': 'burger', 'LC_ALL': 'en_US.UTF-8', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/root/workspaces/turtlebot_ws/install/warehouse_world:/root/workspaces/turtlebot_ws/install/turtlebot3_simulations:/root/workspaces/turtlebot_ws/install/turtlebot3_gazebo:/root/workspaces/turtlebot_ws/install/turtlebot3_fake_node:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[13.394866] (-) TimerEvent: {}
+[13.495340] (-) TimerEvent: {}
+[13.534639] (robot_navigation) CommandEnded: {'returncode': 0}
+[13.540004] (robot_navigation) JobProgress: {'identifier': 'robot_navigation', 'progress': 'install'}
+[13.565256] (robot_navigation) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation'], 'cwd': '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'ACTIVE_WS_PATH': '/root/workspaces/turtlebot_ws', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'SUPERVISOR_GROUP_NAME': 'ttyd', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'HOSTNAME': 'ip-172-31-44-127.eu-central-1.compute.internal', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/root', 'EFS_PATH': '/workspaces/ec549c7e-9bff-47e9-9b6f-ed2414f943e1', 'OLDPWD': '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/robot_navigation', 'ROS_PYTHON_VERSION': '3', 'AWS_CONTAINER_CREDENTIALS_RELATIVE_URI': '/v2/credentials/da9220f9-f96a-4f77-bb6d-8a727c6b043d', 'AWS_EXECUTION_ENV': 'AWS_ECS_FARGATE', 'COLCON_PREFIX_PATH': '/root/workspaces/turtlebot_ws/install', 'ECS_AGENT_URI': 'http://169.254.170.2/api/44633280471b4916856d6c9cf03e6a98-1842134484', 'ROS_DISTRO': 'jazzy', 'AWS_DEFAULT_REGION': 'eu-central-1', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'ECS_CONTAINER_METADATA_URI_V4': 'http://169.254.170.2/v4/44633280471b4916856d6c9cf03e6a98-1842134484', 'TERM': 'xterm-256color', 'ECS_CONTAINER_METADATA_URI': 'http://169.254.170.2/v3/44633280471b4916856d6c9cf03e6a98-1842134484', 'SESSION_UUID': 'ec549c7e-9bff-47e9-9b6f-ed2414f943e1', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'XDG_RUNTIME_DIR': '/tmp/runtime-root', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SUPERVISOR_ENABLED': '1', 'ROS_DOMAIN_ID': '30', 'AMENT_PREFIX_PATH': '/root/workspaces/turtlebot_ws/install/warehouse_world:/root/workspaces/turtlebot_ws/install/turtlebot3_simulations:/root/workspaces/turtlebot_ws/install/turtlebot3_gazebo:/root/workspaces/turtlebot_ws/install/turtlebot3_fake_node:/opt/ros/jazzy', 'DEBIAN_FRONTEND': 'noninteractive', 'ACTIVE_WS_NAME': 'turtlebot_ws', 'AWS_REGION': 'eu-central-1', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'SUPERVISOR_SERVER_URL': 'unix:///var/run/supervisor.sock', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'SUPERVISOR_PROCESS_NAME': 'ttyd', 'PWD': '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation', 'TURTLEBOT3_MODEL': 'burger', 'LC_ALL': 'en_US.UTF-8', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/root/workspaces/turtlebot_ws/install/warehouse_world:/root/workspaces/turtlebot_ws/install/turtlebot3_simulations:/root/workspaces/turtlebot_ws/install/turtlebot3_gazebo:/root/workspaces/turtlebot_ws/install/turtlebot3_fake_node:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[13.595447] (-) TimerEvent: {}
+[13.610546] (robot_navigation) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[13.610892] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/launch\n'}
+[13.641612] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/launch/slam_toolbox_online_async.launch.py\n'}
+[13.678952] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config\n'}
+[13.695555] (-) TimerEvent: {}
+[13.698936] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/slam_toolbox_online_async.yaml\n'}
+[13.733718] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/maps\n'}
+[13.749108] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/rviz\n'}
+[13.784933] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/ament_index/resource_index/package_run_dependencies/robot_navigation\n'}
+[13.795695] (-) TimerEvent: {}
+[13.835799] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/ament_index/resource_index/parent_prefix_path/robot_navigation\n'}
+[13.890024] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/environment/ament_prefix_path.sh\n'}
+[13.895789] (-) TimerEvent: {}
+[13.926947] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/environment/ament_prefix_path.dsv\n'}
+[13.964801] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/environment/path.sh\n'}
+[13.995885] (-) TimerEvent: {}
+[14.004076] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/environment/path.dsv\n'}
+[14.042711] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/local_setup.bash\n'}
+[14.081887] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/local_setup.sh\n'}
+[14.095977] (-) TimerEvent: {}
+[14.122286] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/local_setup.zsh\n'}
+[14.164268] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/local_setup.dsv\n'}
+[14.196080] (-) TimerEvent: {}
+[14.207103] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/package.dsv\n'}
+[14.254980] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/ament_index/resource_index/packages/robot_navigation\n'}
+[14.296197] (-) TimerEvent: {}
+[14.300898] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/cmake/robot_navigationConfig.cmake\n'}
+[14.342356] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/cmake/robot_navigationConfig-version.cmake\n'}
+[14.382430] (robot_navigation) StdoutLine: {'line': b'-- Installing: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/package.xml\n'}
+[14.396299] (-) TimerEvent: {}
+[14.432231] (robot_navigation) CommandEnded: {'returncode': 0}
+[14.496465] (-) TimerEvent: {}
+[14.596716] (-) TimerEvent: {}
+[14.697187] (-) TimerEvent: {}
+[14.797549] (-) TimerEvent: {}
+[14.814417] (robot_navigation) JobEnded: {'identifier': 'robot_navigation', 'rc': 0}
+[14.828511] (-) EventReactorShutdown: {}
