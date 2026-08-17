@@ -33,7 +33,7 @@ amcl:
     laser_model_type: "likelihood_field"
     max_beams: 60
     laser_min_range: -1.0
-    laser_max_range: 3.5 # matches TurtleBot3 LiDAR maximum range
+    laser_max_range: 20.0  # matches TurtleBot3 LiDAR maximum range
     laser_likelihood_max_dist: 2.0
 
     # Sensor model weights

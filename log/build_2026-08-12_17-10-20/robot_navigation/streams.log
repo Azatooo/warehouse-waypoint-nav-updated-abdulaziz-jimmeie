@@ -1,0 +1,57 @@
+[0.202s] Invoking command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/robot_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation
+[0.251s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.547s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.760s] -- Found rclcpp: 28.1.21 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.828s] -- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.850s] -- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.886s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.917s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.033s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.046s] -- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.151s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.267s] -- Found nav2_msgs: 1.3.12 (/opt/ros/jazzy/share/nav2_msgs/cmake)
+[1.536s] -- Found tf2: 0.36.21 (/opt/ros/jazzy/share/tf2/cmake)
+[1.553s] -- Found tf2_ros: 0.36.21 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[1.677s] -- Found visualization_msgs: 5.3.8 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[1.753s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.242s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.242s] -- Configured 'flake8' exclude dirs and/or files: 
+[2.257s] -- Added test 'lint_cmake' to check CMake code style
+[2.272s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.305s] -- Added test 'xmllint' to check XML markup files
+[2.413s] -- Configuring done (2.2s)
+[2.837s] -- Generating done (0.4s)
+[3.101s] -- Build files have been written to: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation
+[3.110s] Invoked command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/robot_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation
+[3.113s] Invoking command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation -- -j4 -l4
+[3.191s] Invoked command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation -- -j4 -l4
+[3.217s] Invoking command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation
+[3.246s] -- Install configuration: ""
+[3.258s] -- Execute custom install script
+[3.276s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/launch/amcl.launch.py
+[3.295s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/launch/nav2_bringup.launch.py
+[3.315s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/launch/slam_toolbox_online_async.launch.py
+[3.339s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/amcl.yaml
+[3.365s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/behavior_server.yaml
+[3.390s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/bt_navigator.yaml
+[3.414s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/controller_server.yaml
+[3.443s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/planner_server.yaml
+[3.468s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/config/slam_toolbox_online_async.yaml
+[3.492s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/maps/warehouse_map.pgm
+[3.523s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/maps/warehouse_map.yaml
+[3.544s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/ament_index/resource_index/package_run_dependencies/robot_navigation
+[3.570s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/ament_index/resource_index/parent_prefix_path/robot_navigation
+[3.595s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/environment/ament_prefix_path.sh
+[3.624s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/environment/ament_prefix_path.dsv
+[3.645s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/environment/path.sh
+[3.670s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/environment/path.dsv
+[3.695s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/local_setup.bash
+[3.723s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/local_setup.sh
+[3.745s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/local_setup.zsh
+[3.768s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/local_setup.dsv
+[3.793s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/package.dsv
+[3.818s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/ament_index/resource_index/packages/robot_navigation
+[3.843s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/cmake/robot_navigationConfig.cmake
+[3.869s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/cmake/robot_navigationConfig-version.cmake
+[3.893s] -- Symlinking: /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/robot_navigation/share/robot_navigation/package.xml
+[3.926s] Invoked command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/robot_navigation

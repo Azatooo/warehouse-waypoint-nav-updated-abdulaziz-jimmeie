@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing warehouse_waypoints.egg-info/PKG-INFO
+writing dependency_links to warehouse_waypoints.egg-info/dependency_links.txt
+writing requirements to warehouse_waypoints.egg-info/requires.txt
+writing top-level names to warehouse_waypoints.egg-info/top_level.txt
+reading manifest file 'warehouse_waypoints.egg-info/SOURCES.txt'
+writing manifest file 'warehouse_waypoints.egg-info/SOURCES.txt'
+running build_ext
+Creating /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages/warehouse-waypoints.egg-link (link to .)
+
+Installed /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints
+running symlink_data
+symbolically linking /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/resource/warehouse_waypoints -> /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/ament_index/resource_index/packages
+symbolically linking /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/package.xml -> /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/warehouse_waypoints

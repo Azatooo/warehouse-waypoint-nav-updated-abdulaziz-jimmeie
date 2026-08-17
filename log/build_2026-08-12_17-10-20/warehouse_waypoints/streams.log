@@ -1,0 +1,17 @@
+[1.645s] Invoking command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints': PYTHONPATH=/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/build --no-deps symlink_data --force
+[1.980s] running develop
+[2.156s] running egg_info
+[2.175s] writing warehouse_waypoints.egg-info/PKG-INFO
+[2.197s] writing dependency_links to warehouse_waypoints.egg-info/dependency_links.txt
+[2.216s] writing requirements to warehouse_waypoints.egg-info/requires.txt
+[2.256s] writing top-level names to warehouse_waypoints.egg-info/top_level.txt
+[2.291s] reading manifest file 'warehouse_waypoints.egg-info/SOURCES.txt'
+[2.314s] writing manifest file 'warehouse_waypoints.egg-info/SOURCES.txt'
+[2.333s] running build_ext
+[2.337s] Creating /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages/warehouse-waypoints.egg-link (link to .)
+[2.350s] 
+[2.354s] Installed /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints
+[2.365s] running symlink_data
+[2.381s] symbolically linking /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/resource/warehouse_waypoints -> /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/ament_index/resource_index/packages
+[2.382s] symbolically linking /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/package.xml -> /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/share/warehouse_waypoints
+[2.402s] Invoked command in '/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints' returned '0': PYTHONPATH=/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/install/warehouse_waypoints/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/workspaces/warehouse-waypoint-nav-abdulaziz-jimmeie/build/warehouse_waypoints/build --no-deps symlink_data --force
